@@ -1,0 +1,138 @@
+<!DOCTYPE HTML>
+<HTML>
+<title></title>
+<body></body>
+<script>
+    /*
+    function greeting(){
+
+        console.log('hello');
+    }
+
+greeting();
+
+const function1= function (){
+
+        console.log('hello2');
+    }
+console.log(function1);
+console.log(typeof function1);
+function1(); //calling a function 
+
+const object1= {
+    num: 25,
+    fun: function greeting(){
+
+        console.log('hello3');
+    }
+
+};
+object1.fun();
+
+function display(param){
+
+    console.log(param);
+}
+
+display(2);
+
+function run(param){
+    param();
+}
+
+run (function(){
+    console.log('hello4');
+});
+*/
+/* 
+setTimeout(function(){
+    console.log('timeout');}
+
+,3000);
+
+console.log('next line');
+
+setInterval(function(){
+
+    console.log('interval');
+
+},3000);
+
+console.log('another one thank you');
+*/
+
+[
+
+    'make dinner',
+    'wash dishes',
+    'watch youtube',
+].forEach(function(value,index){
+    if(value === 'wash dishes'){return;}
+    console.log(index);
+    console. log(value);
+});
+
+
+let add=function(){
+    console.log(2+3);
+}
+add();
+
+function runTwice(fun){
+    fun();
+    fun();
+}
+
+runTwice(add);
+
+
+ti=document.title;
+setInterval(function(){
+    ti='App';
+    },1000);
+setInterval(function(){
+    ti='(2)New messages';
+    },1000);    
+
+
+</script>
+
+<button class="finished-button" onclick="
+let elem=document.querySelector('.finished-button');
+if(elem.innerHTML==='Start')
+    {
+        elem.innerHTML='Loading...';
+    }
+setTimeout(function(){
+    let elem = document.querySelector('.finished-button');
+        elem.innerHTML = 'Finished';
+    
+},2000);
+
+">Start</button>
+
+<button class="cart" onclick="
+let clicks=1;
+console.log(clicks);
+
+let addc=document.querySelector('.cart');
+let okay=document.querySelector('.message');
+
+okay.innerHTML='Added';
+timeoutId=setTimeout(function(){
+    okay.innerHTML='';
+},5000);
+if(clicks>1)
+    {
+        clearTimeout(timeoutId);
+}setTimeout(function(){
+    okay.innerHTML='';
+},5000);
+
+
+">Add to cart</button>
+<p class="message"></p>
+
+
+
+</HTML>
